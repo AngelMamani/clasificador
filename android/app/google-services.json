@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "613374659827",
+    "project_id": "mega-cel-b72ad",
+    "storage_bucket": "mega-cel-b72ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613374659827:android:ea75b292aa8621e6d6bb86",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_clasificador"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "613374659827-vfoir8dsknkvno9bo7rv7fk0kbat27t2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.proyecto_clasificador",
+            "certificate_hash": "430d06aaab2986cbb695b0d6f618bb195f838589"
+          }
+        },
+        {
+          "client_id": "613374659827-cvmgio6i2khb3jt2b0oj0luoojiigqda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7GlqXKRq4tIcl4-85mYA8Q2F3378ftSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "613374659827-cvmgio6i2khb3jt2b0oj0luoojiigqda.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613374659827:android:040d6d56a6e3eea2d6bb86",
+        "android_client_info": {
+          "package_name": "com.unamad.adivinanumero"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "613374659827-4f944fdaaabuu7ngucqi189e67kc08sn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.unamad.adivinanumero",
+            "certificate_hash": "ab954f6aca863f7320a47677ad520a6202b2e951"
+          }
+        },
+        {
+          "client_id": "613374659827-lkjgjjaaomdpt9736cu6qqfsb9p0c994.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.unamad.adivinanumero",
+            "certificate_hash": "430d06aaab2986cbb695b0d6f618bb195f838589"
+          }
+        },
+        {
+          "client_id": "613374659827-cvmgio6i2khb3jt2b0oj0luoojiigqda.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7GlqXKRq4tIcl4-85mYA8Q2F3378ftSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "613374659827-cvmgio6i2khb3jt2b0oj0luoojiigqda.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

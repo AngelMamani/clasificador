@@ -1,0 +1,20 @@
+# INSTRUCCIONES PARA CONVERTIR best.pt A best.tflite
+#
+# 1. En tu notebook de Colab, después de entrenar el modelo, ejecuta:
+#
+#    from ultralytics import YOLO
+#    model = YOLO('runs/classify/castañas_yolo11/weights/best.pt')
+#    model.export(format='tflite', imgsz=224)
+#
+# 2. Descarga el archivo best.tflite generado
+#
+# 3. Colócalo en esta carpeta (assets/best.tflite)
+#
+# 4. Descomenta la línea de assets en pubspec.yaml:
+#    assets:
+#      - assets/best.tflite
+#
+# 5. Ejecuta: flutter pub get
+#
+# 6. Vuelve a ejecutar: flutter run
+
